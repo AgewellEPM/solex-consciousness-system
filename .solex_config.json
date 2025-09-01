@@ -1,0 +1,9 @@
+{
+  "ai_backend": "ollama",
+  "ollama_model": "mistral",
+  "fallback_to_api": false,
+  "api_keys": {
+    "openai": "",
+    "anthropic": ""
+  }
+}
